@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "399558442745",
+    "project_id": "rihla-driver-app",
+    "storage_bucket": "rihla-driver-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399558442745:android:d8508f26ff1b955781ac28",
+        "android_client_info": {
+          "package_name": "com.taxidodriverapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzTxoHgaSZcaSFuIW5Os3AIOnkhR8K1AA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
