@@ -1,0 +1,9 @@
+{
+  "name": "TaxidoDriverUI",
+  "displayName": "TaxidoDriverUI",
+  "extra": {
+    "eas": {
+      "projectId": "b1ec765b-0f8e-4a77-a631-096373206a92"
+    }
+  }
+}
